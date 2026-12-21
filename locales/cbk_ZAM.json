@@ -7882,7 +7882,7 @@
     {
         "identifier": "commands.inputpermission.camera",
         "source_string": "Camera",
-        "translation": "Camera",
+        "translation": "Camara",
         "context": "null",
         "labels": "unassigned, lang",
         "max_length": null
@@ -208616,9 +208616,49 @@
         "max_length": null
     },
     {
+        "identifier": "createWorldScreen.experimentalOffhandParityTitle",
+        "source_string": "Off-hand Parity",
+        "translation": "Off-hand Parity",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
+        "identifier": "createWorldScreen.experimentalOffhandParityDescription",
+        "source_string": "Enable equipping and using items in the off-hand",
+        "translation": "Abri el equipa y usa de maga item na off-hand",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
         "identifier": "hbui.FriendList.online.noCount",
         "source_string": "Online",
         "translation": "Online",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
+        "identifier": "hbui.FriendList.online.playstation.noCount",
+        "source_string": "Online PlayStation® friends",
+        "translation": "Maga amigo na PlayStation® que ta online",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
+        "identifier": "hbui.FriendList.online.switch.noCount",
+        "source_string": "Online Nintendo friends",
+        "translation": "Maga amigo na Nintendo que ta online",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
+        "identifier": "hbui.MainMenu.Discovery.offlineSnackbar",
+        "source_string": "Internet access lost. Discovery unavailable.",
+        "translation": "Ya perde el internet access. Hende disponible el Discovery.",
         "context": "null",
         "labels": "unassigned",
         "max_length": null
@@ -208632,9 +208672,25 @@
         "max_length": null
     },
     {
+        "identifier": "hbui.MarketplaceFilterModal.applyError",
+        "source_string": "Couldn't apply filters. Try again.",
+        "translation": "No hay puede aplica el maga filter. Proba otra vez.",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
         "identifier": "hbui.MarketplacePassBundleClaimedModal.close",
         "source_string": "Close",
         "translation": "Cerra",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
+        "identifier": "hbui.MarketplacePassBundleClaimedModal.description",
+        "source_string": "Equip everything now or visit the Dressing Room to check out your new outfit.",
+        "translation": "Dale vesti con todo ahora o anda na Cuarto de Vestir para mira el de tuyo nuevo outfit.",
         "context": "null",
         "labels": "unassigned",
         "max_length": null
@@ -208648,6 +208704,30 @@
         "max_length": null
     },
     {
+        "identifier": "hbui.MarketplacePassBundleClaimedModal.equipAll",
+        "source_string": "Equip all",
+        "translation": "Dale vesti con todo",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
+        "identifier": "hbui.MarketplacePassBundleClaimedModal.title",
+        "source_string": "%1$s claimed!",
+        "translation": "Ya reclama el %1$s!",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
+        "identifier": "hbui.MarketplacePassPurchaseSubscriptionRoute.banner.offerPrefix",
+        "source_string": "Subscribe for only",
+        "translation": "Suscribi por solo",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
         "identifier": "hbui.MarketplacePassPurchaseSubscriptionRoute.banner.price30Days",
         "source_string": "/30 days",
         "translation": "/30 dias",
@@ -208656,9 +208736,81 @@
         "max_length": null
     },
     {
+        "identifier": "hbui.MarketplacePassPurchaseSubscriptionRoute.banner.price30DaysNarration",
+        "source_string": "%1$s per 30 days",
+        "translation": "%1$s cada 30 dias",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
         "identifier": "hbui.MarketplacePassPurchaseSubscriptionRoute.banner.priceMonthly",
         "source_string": "/month",
         "translation": "/mes",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
+        "identifier": "hbui.MarketplacePassPurchaseSubscriptionRoute.banner.priceMonthlyNarration",
+        "source_string": "%1$s per month",
+        "translation": "%1$s cada mes",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
+        "identifier": "hbui.MarketplacePassPurchaseSubscriptionRoute.banner.title",
+        "source_string": "Marketplace Pass Subscription",
+        "translation": "Suscripcion de Marketplace Pass",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
+        "identifier": "hbui.MarketplacePassPurchaseSubscriptionRoute.banner.trialPrefix",
+        "source_string": "Free 30-day trial, then",
+        "translation": "Trial Libre de 30 dias, despues",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
+        "identifier": "hbui.MarketplacePassPurchaseSubscriptionRoute.banner.trialPrefix.nx",
+        "source_string": "Free 28-day trial, then",
+        "translation": "Trial Libre de 28 dias, despues",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
+        "identifier": "hbui.MarketplacePassPurchaseSubscriptionRoute.checkboxLabel",
+        "source_string": "I agree to the above subscription terms. Subscriptions continue automatically unless canceled.",
+        "translation": "Conforme yo con el terminos de suscripcion arriba. Continua automaticamente el maga suscripcion hasta cancelao.",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
+        "identifier": "hbui.MarketplacePassPurchaseSubscriptionRoute.checkboxUncheckedHint",
+        "source_string": "Accept the subscription terms to subscribe to Marketplace Pass",
+        "translation": "Acepta el terminos de suscripcion para suscribi na Marketplace Pass",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
+        "identifier": "hbui.MarketplacePassPurchaseSubscriptionRoute.description.trial",
+        "source_string": "Start your trial to Marketplace Pass, a monthly subscription to a wide variety of premium Minecraft content. After your trial, you’ll be billed %1$s/month (subject to change) and can cancel to stop future charges at any time.",
+        "translation": "Principia el de tuyo trial na Marketplace Pass, un suscripcion mensual na variedad de premium content de Minecraft. Despues del trial, ay cobra con tu de %1$s/mes (puede cambia) y puede tu cancela en cualquier tiempo para para el maga cobro.",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
+        "identifier": "hbui.MarketplacePassPurchaseSubscriptionRoute.description.trial.nx",
+        "source_string": "A free trial of Marketplace Pass, a 30-day subscription to a wide variety of premium Minecraft content. After your trial, you’ll be billed %1$s/30 days (subject to change) and can cancel to stop future charges at any time.",
+        "translation": "Un trial libre de Marketplace Pass, un suscripcion de 30 dias na variedad de premium content de Minecraft. Despues del trial, ay cobra con tu de %1$s/30 dias (puede cambia) y puede tu cancela en cualquier tiempo para para el maga cobro.",
         "context": "null",
         "labels": "unassigned",
         "max_length": null
@@ -208680,9 +208832,41 @@
         "max_length": null
     },
     {
+        "identifier": "hbui.MarketplacePassPurchaseSubscriptionRoute.link.servicesAgreement",
+        "source_string": "Services agreement",
+        "translation": "Services agreement",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
         "identifier": "hbui.MarketplacePassPurchaseSubscriptionRoute.purchaseButton.disabled",
         "source_string": "disabled",
-        "translation": "desactivao",
+        "translation": "desabilitao",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
+        "identifier": "hbui.MarketplacePassPurchaseSubscriptionRoute.purchaseButton.disabled.hint",
+        "source_string": "You need to accept the subscription terms above to subscribe to Marketplace Pass",
+        "translation": "Necesita tu acepta el terminos de suscripcion arriba para suscribi na Marketplace Pass",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
+        "identifier": "hbui.MarketplacePassPurchaseSubscriptionRoute.purchaseButton.subscribe",
+        "source_string": "Subscribe",
+        "translation": "Suscribi",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
+        "identifier": "hbui.MarketplacePassPurchaseSubscriptionRoute.purchaseError.body",
+        "source_string": "Sorry, we were unable to complete that action. Maybe check your internet connection?",
+        "translation": "Perdon, no hay puede kame completa ese accion. Revisa tal vez el de tuyo internet connection?",
         "context": "null",
         "labels": "unassigned",
         "max_length": null
@@ -208714,7 +208898,7 @@
     {
         "identifier": "hbui.MarketplacePassPurchaseSubscriptionRoute.terms.hint",
         "source_string": "Press again to enter and read Terms & Conditions",
-        "translation": "Pichi otra vez para entra y lee el Terms & Conditions",
+        "translation": "Pichi otra vez para entra y lee el Terms y Condiciones",
         "context": "null",
         "labels": "unassigned",
         "max_length": null
@@ -208730,7 +208914,7 @@
     {
         "identifier": "hbui.MarketplacePassPurchaseSubscriptionRoute.terms.role",
         "source_string": "text block",
-        "translation": "text block",
+        "translation": "Bloque de texto",
         "context": "null",
         "labels": "unassigned",
         "max_length": null
@@ -208744,9 +208928,25 @@
         "max_length": null
     },
     {
+        "identifier": "hbui.MarketplacePassPurchaseSubscriptionRoute.welcomeModal.body",
+        "source_string": "Thank you for subscribing. You can now enjoy premium, curated content!",
+        "translation": "Gracias por suscribi. Puede ya tu disfruta de premium content que ya escoge con cuidao!",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
         "identifier": "hbui.MarketplacePassPurchaseSubscriptionRoute.welcomeModal.close",
         "source_string": "Close",
         "translation": "Cerra",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
+        "identifier": "hbui.MarketplacePassPurchaseSubscriptionRoute.welcomeModal.title",
+        "source_string": "Welcome to Marketplace Pass!",
+        "translation": "Bienvenido na Marketplace Pass!",
         "context": "null",
         "labels": "unassigned",
         "max_length": null
@@ -208760,6 +208960,46 @@
         "max_length": null
     },
     {
+        "identifier": "hbui.PlayerTag.hint.multi",
+        "source_string": "Press to access player profile. Move up or down to select a different player. Move right for timeline data for this player.",
+        "translation": "Pichi para accesa el profile del jugador. Mueve pa'arriba o pa'abajo para selecciona otro jugador. Move Pa'derecha para mira el timeline data de este jugador.",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
+        "identifier": "hbui.PlayerTag.hint.single",
+        "source_string": "Press to access player profile. Move right for timeline data for this player.",
+        "translation": "Pichi para accesa el profile del jugador. Move Pa'derecha para mira el timeline data de este jugador.",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
+        "identifier": "hbui.Realms.InviteLinks.activeLinks",
+        "source_string": "Active links",
+        "translation": "Maga link activo",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
+        "identifier": "hbui.Realms.InviteLinks.copied",
+        "source_string": "Invite link copied to your clipboard.",
+        "translation": "Ya copia na clipboard el invite link.",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
+        "identifier": "hbui.Realms.InviteLinks.copyLink",
+        "source_string": "Copy link",
+        "translation": "Copia el link",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
         "identifier": "hbui.Realms.InviteLinks.createLink",
         "source_string": "Create new link",
         "translation": "Crea nuevo link",
@@ -208768,9 +209008,41 @@
         "max_length": null
     },
     {
+        "identifier": "hbui.Realms.InviteLinks.dateTime",
+        "source_string": "%1$s, %2$s %3$s at %4$s",
+        "translation": "%1$s, %2$s %3$s na %4$s",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
         "identifier": "hbui.Realms.InviteLinks.deactivated",
         "source_string": "Deactivated",
         "translation": "Desactivao",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
+        "identifier": "hbui.Realms.InviteLinks.deleted",
+        "source_string": "Invite link deleted",
+        "translation": "Ya borra el invite link",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
+        "identifier": "hbui.Realms.InviteLinks.deleteLink",
+        "source_string": "Delete link",
+        "translation": "Borra el link",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
+        "identifier": "hbui.Realms.InviteLinks.DeleteModal.body",
+        "source_string": "This will remove the invite link from the Realm. Anyone who has already joined will stay, but no one new can join using this link.",
+        "translation": "Ay quita este con el invite link de Realm. El maga ya entra ya, ay queda, pero ningun nuevo puede entra usando este link.",
         "context": "null",
         "labels": "unassigned",
         "max_length": null
@@ -208810,7 +209082,15 @@
     {
         "identifier": "hbui.Realms.InviteLinks.EditLink.activateDescription",
         "source_string": "Activate this link to allow people to join with it.",
-        "translation": "Activa con este link para manda con maga gente entra con este.",
+        "translation": "Activa este link para puede entra el maga gente con este.",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
+        "identifier": "hbui.Realms.InviteLinks.EditLink.deactivatedBanner",
+        "source_string": "This link is currently deactivated.",
+        "translation": "Desactivao ahora este link.",
         "context": "null",
         "labels": "unassigned",
         "max_length": null
@@ -208864,9 +209144,57 @@
         "max_length": null
     },
     {
+        "identifier": "hbui.Realms.InviteLinks.EditLink.expirationDescription",
+        "source_string": "Link expires %1$s",
+        "translation": "Ta expira el link %1$s",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
+        "identifier": "hbui.Realms.InviteLinks.EditLink.expirationLabel",
+        "source_string": "Set expiration date",
+        "translation": "Pone fecha de expiracion",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
+        "identifier": "hbui.Realms.InviteLinks.EditLink.expirationPlaceholder",
+        "source_string": "Set expiration",
+        "translation": "Pone expiracion",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
+        "identifier": "hbui.Realms.InviteLinks.EditLink.header",
+        "source_string": "%1$s edit link",
+        "translation": "Edit link de %1$s",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
+        "identifier": "hbui.Realms.InviteLinks.EditLink.inviteLink",
+        "source_string": "Invite link:",
+        "translation": "Invite link:",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
         "identifier": "hbui.Realms.InviteLinks.EditLink.inviteLinkDescription",
         "source_string": "This link will let people join your Realm. You can share it anywhere.",
-        "translation": "Manda con este link con maga gente entra na Realm de tuyo. Puede tu comparti con este maskin donde man tu quiere.",
+        "translation": "Con este link, puede entra el maga gente na tuyo Realm. Puede tu comparti este maskin donde.",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
+        "identifier": "hbui.Realms.InviteLinks.EditLink.inviteLinkDetails",
+        "source_string": "Invite link details",
+        "translation": "Detalles del invite link",
         "context": "null",
         "labels": "unassigned",
         "max_length": null
@@ -208896,6 +209224,38 @@
         "max_length": null
     },
     {
+        "identifier": "hbui.Realms.InviteLinks.emptyText",
+        "source_string": "You can add up to %1$s invite links and share them so people can join your Realm.",
+        "translation": "Puede tu agrega hasta %1$s invite link y comparti con ellos para el maga gente puede entra na de tuyo Realm.",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
+        "identifier": "hbui.Realms.InviteLinks.emptyTitle",
+        "source_string": "No invite links found",
+        "translation": "No hay invite link",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
+        "identifier": "hbui.Realms.InviteLinks.errors.createBody",
+        "source_string": "There was an error adding a link to this Realm, please try again.",
+        "translation": "Tiene error na agrega de link para este Realm, favor proba otra vez.",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
+        "identifier": "hbui.Realms.InviteLinks.errors.createTitle",
+        "source_string": "Error adding link",
+        "translation": "Error na agrega de link",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
         "identifier": "hbui.Realms.InviteLinks.errors.deleteBody",
         "source_string": "There was an error deleting this link, please try again.",
         "translation": "Ya tiene error na borrada de este link, favor proba otra vez.",
@@ -208904,9 +209264,65 @@
         "max_length": null
     },
     {
+        "identifier": "hbui.Realms.InviteLinks.errors.deleteTitle",
+        "source_string": "Error deleting link",
+        "translation": "Error na borra de link",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
         "identifier": "hbui.Realms.InviteLinks.errors.updateBody",
         "source_string": "There was an error updating this link, please try again.",
         "translation": "Ya tiene error hace update con este link, favor proba otra vez.",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
+        "identifier": "hbui.Realms.InviteLinks.errors.updateTitle",
+        "source_string": "Error updating link",
+        "translation": "Error na actualiza de link",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
+        "identifier": "hbui.Realms.InviteLinks.expired",
+        "source_string": "Expired %1$s",
+        "translation": "Acabao %1$s",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
+        "identifier": "hbui.Realms.InviteLinks.expires",
+        "source_string": "Expires %1$s",
+        "translation": "Ta expira %1$s",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
+        "identifier": "hbui.Realms.InviteLinks.header",
+        "source_string": "%1$s invite links (%2$s/%3$s)",
+        "translation": "%1$s invite link (%2$s/%3$s)",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
+        "identifier": "hbui.Realms.InviteLinks.inactiveLinks",
+        "source_string": "Inactive links",
+        "translation": "Maga link inactivo",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
+        "identifier": "hbui.Realms.InviteLinks.linkOptions",
+        "source_string": "Link options",
+        "translation": "Opciones del link",
         "context": "null",
         "labels": "unassigned",
         "max_length": null
@@ -208928,9 +209344,25 @@
         "max_length": null
     },
     {
+        "identifier": "hbui.Realms.InviteLinks.narration.copyHint",
+        "source_string": "Copy the link to share it",
+        "translation": "Copia el link para comparti",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
         "identifier": "hbui.Realms.InviteLinks.narration.disabled",
         "source_string": "Disabled",
         "translation": "Desabilitao",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
+        "identifier": "hbui.Realms.InviteLinks.narration.editHint",
+        "source_string": "Press to edit invite link",
+        "translation": "Pichi para edit el invite link",
         "context": "null",
         "labels": "unassigned",
         "max_length": null
@@ -208976,9 +209408,25 @@
         "max_length": null
     },
     {
+        "identifier": "hbui.Realms.InviteLinks.Options.editLink",
+        "source_string": "Edit link settings",
+        "translation": "Edit configuraciones del link",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
         "identifier": "hbui.Realms.InviteLinks.Options.shareLink",
         "source_string": "Share link",
         "translation": "Comparti link",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
+        "identifier": "hbui.Realms.InviteLinks.shareText",
+        "source_string": "Come join me in this Realm!",
+        "translation": "Entra con yo na este Realm!",
         "context": "null",
         "labels": "unassigned",
         "max_length": null
@@ -209016,6 +209464,14 @@
         "max_length": null
     },
     {
+        "identifier": "hbui.Realms.RealmsHub.SlotsScreen.Accordion.description.withPacks",
+        "source_string": "Manage packs below",
+        "translation": "Administra maga pack abajo",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
         "identifier": "hbui.Realms.RealmsHub.SlotsScreen.Accordion.onExpandNarrationHint.empty",
         "source_string": "There are no packs applied to this world . Edit world to manage resource and behavior packs",
         "translation": "No hay pack aplicao na este mundo . Edit mundo para administra Resource y Behavior Pack",
@@ -209027,6 +209483,30 @@
         "identifier": "hbui.Realms.RealmsHub.SlotsScreen.Accordion.onExpandNarrationHint.withPacks",
         "source_string": "Navigate down to access active packs",
         "translation": "Anda abajo para accesa maga pack activo",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
+        "identifier": "hbui.RealmsTerms.Core",
+        "source_string": "Realms is a subscription for a personal Realms server, and if applicable includes additional content and features, to be used with supported versions of Minecraft (game is required and sold separately).  An active subscription is required to use your personal Realms server, and any applicable additional content and features. Service, content, features, availability, requirements, and performance vary over time, by region, by Realms subscription plan, by platform and by device, and may change or be retired. Play on console requires a platform specific online subscription (sold separately). For recurring subscriptions, and for promotional trials (if any) after the trial period: subscription automatically continues to be charged at the then-current regular price (subject to change; plus applicable taxes) unless cancelled. Discounts are based on retail price, are not combinable with other offers, and are not redeemable for cash.\\n\\nBy subscribing you are authorizing recurring payments at the intervals you selected, until cancelled or recurring billing is turned off. To stop being charged, cancel your subscription or turn off recurring billing on the platform from which you originally subscribed, before the next billing date.  If your subscription terminates or a content item is removed from the catalog, e.g., Marketplace Pass catalog, (if content is included in your subscription), you must reactivate your subscription or buy the content separately to continue using it.  Charges may be increased with at least 30 days notice. This does not affect your additional rights under applicable law. If a third party console platform or a mobile app store platform is billing you for your subscription, contact them for information about billing, cancellation, and refunds.\\n\\nPlease back up your Worlds; once you apply Add-ons to your World(s), you may experience bugs if the Add-ons are removed from the catalog or due to expiration of your subscription. If your subscription is inactive for more than 18 months, Microsoft may permanently delete your Realm’s data. Realms requires continuous Internet access, download(s) (sufficient storage, broadband, and ISP fees apply) and a Microsoft account. If you play Minecraft through Game Pass, Realms is a separate subscription, so if your Game Pass subscription terminates, you must reactivate your Game Pass subscription or purchase Minecraft separately to continue using Realms. Subject to the Minecraft EULA, Microsoft Services Agreement, and Microsoft Privacy Statement.\\n\\nMinecraft Bedrock & Java Edition cross-play is not supported.",
+        "translation": "El Realms ta un suscripcion para un personal Realms server, y si aplicable, incluyi tambien maga content y feature adicional, para usa con maga version de Minecraft que soportao (el juego necesita y ta vende separao).  Necesita un suscripcion activo para usa el de tuyo personal Realms server, y cualquier content y feature adicional aplicable. El servicio, content, feature, disponibilidad, requisito, y performance ta cambia segun el tiempo, region, plan de suscripcion de Realms, platform y device, y puede cambia o quita. Para juga na console necesita un suscripcion online especifico del platform (ta vende separao). Para maga suscripcion recurrente, y para maga trial promocional (si tiene) despues del periodo de trial: sigue el cobro automaticamente na precio regular de entonces (puede cambia; mas impuesto aplicable) hasta cancelao. El maga descuento ta basa na precio retail, hende puede combina con otro oferta, y hende puede cambia por cash.\\n\\nCuando suscribi tu, ta autoriza tu el maga pago recurrente na intervalo que ya escoge tu, hasta que cancelao o apagao el billing recurrente. Para para el cobro, cancela el de tuyo suscripcion o apaga el billing recurrente na platform donde ya suscribi tu primero, antes del proximo fecha de billing.  Si termina el de tuyo suscripcion o ya quita el un content del catalog, por ejemplo, el catalog de Marketplace Pass, (si incluyido el content na de tuyo suscripcion), necesita tu reactiva el de tuyo suscripcion o compra el content separao para sigue usa con el.  Puede aumenta el maga cobro con aviso de por lo menos 30 dias. Esto no afecta el de tuyo maga derecho adicional segun el ley aplicable. Si un console platform de tercero o un mobile app store platform ta cobra con tu para el de tuyo suscripcion, contacta con ellos para informacion sobre billing, cancelacion, y refund.\\n\\nFavor hace backup de tuyo maga Mundo; cuando aplica tu maga Add-on na de tuyo Mundo, puede tiene bug si quita el maga Add-on del catalog o por expiracion del de tuyo suscripcion. Si inactivo el de tuyo suscripcion por mas de 18 meses, puede borra permanentemente de Microsoft el data del de tuyo Realm. El Realms necesita continuo Internet access, download (aplica el suficiente storage, broadband, y fee de ISP) y un Microsoft account. Si juga tu Minecraft por Game Pass, separao suscripcion el Realms, entonces si termina el de tuyo suscripcion de Game Pass, necesita tu reactiva el de tuyo suscripcion de Game Pass o compra Minecraft separao para sigue usa el Realms. Sujeto con el Minecraft EULA, Microsoft Services Agreement, y Microsoft Privacy Statement.\\n\\nEl cross-play entre Minecraft Bedrock y Java Edition hende soportao.",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
+        "identifier": "hbui.RealmsTerms.Plus",
+        "source_string": "Realms is a subscription for a personal Realms server, and if applicable includes additional content and features, to be used with supported versions of Minecraft (game is required and sold separately).  An active subscription is required to use your personal Realms server, and any applicable additional content and features. Service, content, features, availability, requirements, and performance vary over time, by region, by Realms subscription plan, by platform and by device, and may change or be retired. Play on console requires a platform specific online subscription (sold separately). For recurring subscriptions, and for promotional trials (if any) after the trial period: subscription automatically continues to be charged at the then-current regular price (subject to change; plus applicable taxes) unless cancelled. Discounts are based on retail price, are not combinable with other offers, and are not redeemable for cash.\\n\\nBy subscribing you are authorizing recurring payments at the intervals you selected, until cancelled or recurring billing is turned off. To stop being charged, cancel your subscription or turn off recurring billing on the platform from which you originally subscribed, before the next billing date.  If your subscription terminates or a content item is removed from the catalog, e.g., Marketplace Pass catalog, (if content is included in your subscription), you must reactivate your subscription or buy the content separately to continue using it.  Charges may be increased with at least 30 days notice. This does not affect your additional rights under applicable law. If a third party console platform or a mobile app store platform is billing you for your subscription, contact them for information about billing, cancellation, and refunds.\\n\\nPlease back up your Worlds; once you apply Add-ons to your World(s), you may experience bugs if the Add-ons are removed from the catalog or due to expiration of your subscription. If your subscription is inactive for more than 18 months, Microsoft may permanently delete your Realm’s data. Realms requires continuous Internet access, download(s) (sufficient storage, broadband, and ISP fees apply) and a Microsoft account. If you play Minecraft through Game Pass, Realms is a separate subscription, so if your Game Pass subscription terminates, you must reactivate your Game Pass subscription or purchase Minecraft separately to continue using Realms. Subject to the Minecraft EULA, Microsoft Services Agreement, and Microsoft Privacy Statement.\\n\\nMinecraft Bedrock & Java Edition cross-play is not supported.",
+        "translation": "El Realms ta un suscripcion para un personal Realms server, y si aplicable, incluyi tambien maga content y feature adicional, para usa con maga version de Minecraft que soportao (el juego necesita y ta vende separao).  Necesita un suscripcion activo para usa el de tuyo personal Realms server, y cualquier content y feature adicional aplicable. El servicio, content, feature, disponibilidad, requisito, y performance ta cambia segun el tiempo, region, plan de suscripcion de Realms, platform y device, y puede cambia o quita. Para juga na console necesita un suscripcion online especifico del platform (ta vende separao). Para maga suscripcion recurrente, y para maga trial promocional (si tiene) despues del periodo de trial: sigue el cobro automaticamente na precio regular de entonces (puede cambia; mas impuesto aplicable) hasta cancelao. El maga descuento ta basa na precio retail, hende puede combina con otro oferta, y hende puede cambia por cash.\\n\\nCuando suscribi tu, ta autoriza tu el maga pago recurrente na intervalo que ya escoge tu, hasta que cancelao o apagao el billing recurrente. Para para el cobro, cancela el de tuyo suscripcion o apaga el billing recurrente na platform donde ya suscribi tu primero, antes del proximo fecha de billing.  Si termina el de tuyo suscripcion o ya quita el un content del catalog, por ejemplo, el catalog de Marketplace Pass, (si incluyido el content na de tuyo suscripcion), necesita tu reactiva el de tuyo suscripcion o compra el content separao para sigue usa con el.  Puede aumenta el maga cobro con aviso de por lo menos 30 dias. Esto no afecta el de tuyo maga derecho adicional segun el ley aplicable. Si un console platform de tercero o un mobile app store platform ta cobra con tu para el de tuyo suscripcion, contacta con ellos para informacion sobre billing, cancelacion, y refund.\\n\\nFavor hace backup de tuyo maga Mundo; cuando aplica tu maga Add-on na de tuyo Mundo, puede tiene bug si quita el maga Add-on del catalog o por expiracion del de tuyo suscripcion. Si inactivo el de tuyo suscripcion por mas de 18 meses, puede borra permanentemente de Microsoft el data del de tuyo Realm. El Realms necesita continuo Internet access, download (aplica el suficiente storage, broadband, y fee de ISP) y un Microsoft account. Si juga tu Minecraft por Game Pass, separao suscripcion el Realms, entonces si termina el de tuyo suscripcion de Game Pass, necesita tu reactiva el de tuyo suscripcion de Game Pass o compra Minecraft separao para sigue usa el Realms. Sujeto con el Minecraft EULA, Microsoft Services Agreement, y Microsoft Privacy Statement.\\n\\nEl cross-play entre Minecraft Bedrock y Java Edition hende soportao.",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
+        "identifier": "hbui.StorageMigrationModal.allDoneDescription",
+        "source_string": "Your files have been copied successfully. Please restart Minecraft.",
+        "translation": "Ya copia bien el de tuyo maga file. Favor reinicia Minecraft.",
         "context": "null",
         "labels": "unassigned",
         "max_length": null
@@ -209048,9 +209528,49 @@
         "max_length": null
     },
     {
+        "identifier": "hbui.StorageMigrationModal.copyingTitle",
+        "source_string": "Copying files",
+        "translation": "Ta copia maga file",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
+        "identifier": "hbui.StorageMigrationModal.errorDescription",
+        "source_string": "We couldn't copy all your files. We encountered the following error: (%1$s).",
+        "translation": "No hay puede kame copia todo el de tuyo maga file. Ya encontra kame el siguiente error: (%1$s).",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
+        "identifier": "hbui.StorageMigrationModal.errorTitle",
+        "source_string": "Trouble copying files!",
+        "translation": "Tiene problema na copia de maga file!",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
         "identifier": "hbui.StorageMigrationModal.exitButton",
         "source_string": "Exit",
         "translation": "Sale",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
+        "identifier": "hbui.StorageMigrationModal.filesLeft",
+        "source_string": "Files left: %1$s",
+        "translation": "Maga file que queda: %1$s",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
+        "identifier": "hbui.StorageMigrationModal.freeUpSpace",
+        "source_string": "Please free up at least %1$s to continue.",
+        "translation": "Favor libera por lo menos %1$s para continua.",
         "context": "null",
         "labels": "unassigned",
         "max_length": null
@@ -209064,6 +209584,14 @@
         "max_length": null
     },
     {
+        "identifier": "hbui.StorageMigrationModal.newLocationDescription",
+        "source_string": "We need to copy your files to a different location on your device.",
+        "translation": "Necesita kame copia el de tuyo maga file na otro lugar del de tuyo device.",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
         "identifier": "hbui.StorageMigrationModal.newLocationTitle",
         "source_string": "New storage location",
         "translation": "Nuevo lugar del storage",
@@ -209072,9 +209600,17 @@
         "max_length": null
     },
     {
+        "identifier": "hbui.StorageMigrationModal.outOfSpaceDescription",
+        "source_string": "You don't have enough free space to copy your files to a new location.",
+        "translation": "No hay suficiente espacio libre para copia el de tuyo maga file na nuevo lugar.",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
         "identifier": "hbui.StorageMigrationModal.outOfSpaceTitle",
         "source_string": "Not enough free space",
-        "translation": "No suficiente libre espacio",
+        "translation": "No hay suficiente Espacio Libre",
         "context": "null",
         "labels": "unassigned",
         "max_length": null
@@ -209096,9 +209632,129 @@
         "max_length": null
     },
     {
+        "identifier": "hbui.StorageMigrationModal.startCopyingButton",
+        "source_string": "Start copying files",
+        "translation": "Principia copia de maga file",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
+        "identifier": "hbui.StorageMigrationModal.totalFileSize",
+        "source_string": "Total file size: %1$s",
+        "translation": "Grandor total del file: %1$s",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
+        "identifier": "hbui.Timeline.hint.multi",
+        "source_string": "Move right for the next day, or up or down to select a different player row on this day.",
+        "translation": "Move Pa'derecha para el proximo dia, o pa'arriba o pa'abajo para selecciona otro fila de jugador na este dia.",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
+        "identifier": "hbui.Timeline.hint.single",
+        "source_string": "Move right for the next day",
+        "translation": "Move Pa'derecha para el proximo dia",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
+        "identifier": "hbui.EditorBlockTable.changeReplacement",
+        "source_string": "Change Replacement Block",
+        "translation": "Cambia Bloque de Reemplazo",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
+        "identifier": "hbui.EditorBlockTable.chooseAction",
+        "source_string": "Choose action",
+        "translation": "Escoge accion",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
+        "identifier": "hbui.EditorBlockTable.revertReplacement",
+        "source_string": "Revert Replacement",
+        "translation": "Revierte el Reemplazo",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
+        "identifier": "hbui.EditorStatusBar.dragItem",
+        "source_string": "Drag to reorder",
+        "translation": "Arrastra para ordena otra vez",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
+        "identifier": "hbui.EditorStatusBar.itemOptions.copyValue",
+        "source_string": "Copy value to clipboard",
+        "translation": "Copia el valor na clipboard",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
+        "identifier": "hbui.EditorStatusBar.itemOptions.copyValue.tooltip",
+        "source_string": "Copies the value of the status item to the clipboard. Use middle-click on the status item for the same behavior.",
+        "translation": "Ta copia el valor del status item na clipboard. Usa el middle-click na status item para el mismo efecto.",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
+        "identifier": "hbui.EditorStatusBar.itemOptions.fixedWidthRatio",
+        "source_string": "Fixed width",
+        "translation": "Ancho fijo",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
+        "identifier": "hbui.EditorStatusBar.itemOptions.fixedWidthRatio.tooltip",
+        "source_string": "Turn on to manually adjust relative space of the status item. Set a fixed width as a fraction of the full status bar.",
+        "translation": "Abri para ajusta manualmente el espacio relativo del status item. Pone un ancho fijo como fraccion del status bar completo.",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
         "identifier": "hbui.EditorStatusBar.itemOptions.icon",
         "source_string": "Icon",
         "translation": "Icon",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
+        "identifier": "hbui.EditorStatusBar.itemOptions.icon.tooltip",
+        "source_string": "Show or hide the status bar item's icon.",
+        "translation": "Mostra o esconde el icon del status bar item.",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
+        "identifier": "hbui.EditorStatusBar.itemOptions.label",
+        "source_string": "Label",
+        "translation": "Label",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
+        "identifier": "hbui.EditorStatusBar.itemOptions.label.tooltip",
+        "source_string": "Show or hide the status bar item's label.",
+        "translation": "Mostra o esconde el label del status bar item.",
         "context": "null",
         "labels": "unassigned",
         "max_length": null
@@ -209112,9 +209768,65 @@
         "max_length": null
     },
     {
+        "identifier": "hbui.EditorStatusBar.itemOptions.remove.tooltip",
+        "source_string": "Remove this item from the status bar.",
+        "translation": "Quita este item del status bar.",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
         "identifier": "hbui.EditorStatusBar.itemOptions.title",
         "source_string": "Options",
         "translation": "Opciones",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
+        "identifier": "hbui.EditorStatusBar.itemOptions.value",
+        "source_string": "Value/Data",
+        "translation": "Valor/Data",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
+        "identifier": "hbui.EditorStatusBar.itemOptions.value.tooltip",
+        "source_string": "Show or hide the status bar item's value.",
+        "translation": "Mostra o esconde el valor del status bar item.",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
+        "identifier": "hbui.EditorStatusBar.manage",
+        "source_string": "Manage status bar items",
+        "translation": "Administra maga item del status bar",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
+        "identifier": "hbui.EditorStatusBar.manage.tooltip",
+        "source_string": "Choose which items appear on the status bar and reorder them.",
+        "translation": "Escoge cuales item ay aparece na status bar y ordena otra vez con ellos.",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
+        "identifier": "hbui.EditorStatusBar.moveDown",
+        "source_string": "Move down",
+        "translation": "Mueve pa'abajo",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
+        "identifier": "hbui.EditorStatusBar.moveUp",
+        "source_string": "Move up",
+        "translation": "Mueve pa'arriba",
         "context": "null",
         "labels": "unassigned",
         "max_length": null
@@ -209131,6 +209843,38 @@
         "identifier": "hbui.EditorStatusBar.previousPage",
         "source_string": "Previous page",
         "translation": "Pagina anterior",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
+        "identifier": "hbui.EditorStatusBar.selectorTitle",
+        "source_string": "Status Bar Options",
+        "translation": "Opciones del Status Bar",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
+        "identifier": "hbui.EditorStatusBar.temporarilyHidden",
+        "source_string": "Temporarily hidden",
+        "translation": "Escondido por un rato",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
+        "identifier": "hbui.EditorStatusBar.visibility.title",
+        "source_string": "Item visibility",
+        "translation": "Visibilidad del item",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
+        "identifier": "hbui.EditorStatusBar.visibility.tooltip",
+        "source_string": "Show or hide this item on the status bar.",
+        "translation": "Mostra o esconde este item na status bar.",
         "context": "null",
         "labels": "unassigned",
         "max_length": null
@@ -209160,9 +209904,49 @@
         "max_length": null
     },
     {
+        "identifier": "accessibility.text.USD",
+        "source_string": "Dollar:Cent:.",
+        "translation": "Dollar:Cent:.",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
         "identifier": "chat.settings.chatChannelsHeader",
         "source_string": "Chat Channels",
         "translation": "Maga Canal de Chat",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
+        "identifier": "chat.settings.chatChannelsLabel",
+        "source_string": "Customize which channels you wish to see in chat.",
+        "translation": "Personaliza cuales channel quiere tu mira na chat.",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
+        "identifier": "chat.settings.globalChannelToggle",
+        "source_string": "Global channel",
+        "translation": "Global channel",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
+        "identifier": "chat.settings.worldChannelToggle",
+        "source_string": "World channel",
+        "translation": "Channel del Mundo",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
+        "identifier": "chat.settings.partyChannelToggle",
+        "source_string": "Party channel",
+        "translation": "Party channel",
         "context": "null",
         "labels": "unassigned",
         "max_length": null
@@ -209176,9 +209960,353 @@
         "max_length": null
     },
     {
+        "identifier": "resourcePack.selected.title.packs.server",
+        "source_string": "Active (on Server)",
+        "translation": "Activo (na Server)",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
+        "identifier": "resourcePack.editor.toolRail.primitiveTool.warning.previewNotUpdated",
+        "source_string": "Could not update primitive preview",
+        "translation": "No hay puede actualiza el preview del primitivo",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
+        "identifier": "resourcePack.editor.toolRail.primitiveTool.info.placementCancelled",
+        "source_string": "Placement cancelled",
+        "translation": "Cancelao el placement",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
+        "identifier": "resourcePack.editor.toolRail.primitiveTool.warning.placementInProgress",
+        "source_string": "Primitive placement already in progress",
+        "translation": "Ta hace pa el placement del primitivo",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
+        "identifier": "resourcePack.editor.toolRail.primitiveTool.warning.placementRequestInProgress",
+        "source_string": "A placement request is already in progress. Ignoring new placement request.",
+        "translation": "Ta hace pa un placement request. Ta ignora el nuevo placement request.",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
+        "identifier": "resourcePack.editor.toolRail.primitiveTool.info.placementStateMissing",
+        "source_string": "Expected to have placement state for the primitive",
+        "translation": "Esperao que tiene placement state para el primitivo",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
+        "identifier": "resourcePack.editor.toolRail.primitiveTool.info.paletteChanged",
+        "source_string": "Primitive placement cancelled because the selected palette changed",
+        "translation": "Cancelao el placement del primitivo porque ya cambia el palette que selecciona",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
+        "identifier": "resourcePack.editor.toolRail.primitiveTool.info.primitiveGenerationCancelled",
+        "source_string": "Primitive generation was cancelled",
+        "translation": "Cancelao el generacion del primitivo",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
+        "identifier": "resourcePack.editor.toolRail.primitiveTool.info.primitiveGenerationSuccessful",
+        "source_string": "Primitive placed successfully",
+        "translation": "Ya pone bien el primitivo",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
+        "identifier": "resourcePack.editor.toolRail.primitiveTool.warning.noChangesMade",
+        "source_string": "No changes were made during placement",
+        "translation": "No hay cambio durante el placement",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
+        "identifier": "resourcePack.editor.toolRail.primitiveTool.error.undoFailed",
+        "source_string": "Failed to undo completed placement: %s",
+        "translation": "Falla na undo del placement completao: %s",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
+        "identifier": "resourcePack.editor.toolRail.primitiveTool.error.primitiveCreationFailed",
+        "source_string": "Failed to create primitive: %s",
+        "translation": "Falla na crea del primitivo: %s",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
+        "identifier": "resourcePack.editor.toolRail.primitiveTool.info.blockPlacementStartInfo",
+        "source_string": "Placing %s blocks",
+        "translation": "Ta pone %s maga bloque",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
+        "identifier": "resourcePack.editor.exportProject.exportNotes.exportCancelled",
+        "source_string": "The export was cancelled",
+        "translation": "Ya cancela el export",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
+        "identifier": "resourcePack.editor.exportProject.exportNotes.cancelling",
+        "source_string": "Cancelling... Layouts already baked are being removed from the world",
+        "translation": "Ta cancela... Ta quita na mundo el maga layout que ya bake",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
         "identifier": "resourcePack.editor.exportProject.cancel",
         "source_string": "Cancel",
         "translation": "Cancel",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
+        "identifier": "resourcePack.editor.exportProject.cancel.tooltip",
+        "source_string": "Stops the export. Layouts already baked are still removed from the world. Once the world itself is being exported, the export finishes",
+        "translation": "Para el export. Ta quita todavia na mundo el maga layout que ya bake. Cuando ta export na el mundo mismo, termina el export",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
+        "identifier": "resourcePack.editor.exportProgress.step.starting",
+        "source_string": "Preparing...",
+        "translation": "Ta prepara...",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
+        "identifier": "resourcePack.editor.exportProgress.step.removingLeftoverLayouts",
+        "source_string": "Removing layouts left by an interrupted export (%1$s of %2$s)",
+        "translation": "Ta quita maga layout que ya queda de un export que interrumpio (%1$s de %2$s)",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
+        "identifier": "resourcePack.editor.exportProgress.step.bakingLayouts",
+        "source_string": "Baking layouts (%1$s of %2$s)",
+        "translation": "Ta bake maga layout (%1$s de %2$s)",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
+        "identifier": "resourcePack.editor.exportProgress.step.exportingWorld",
+        "source_string": "Copying the world",
+        "translation": "Ta copia el mundo",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
+        "identifier": "resourcePack.editor.exportProgress.step.removingBakedLayouts",
+        "source_string": "Removing baked layouts from the editor world (%1$s of %2$s)",
+        "translation": "Ta quita maga layout que ya bake na mundo del editor (%1$s de %2$s)",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
+        "identifier": "resourcePack.editor.exportProgress.step.finishing",
+        "source_string": "Finishing...",
+        "translation": "Ta termina...",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
+        "identifier": "resourcePack.editor.timeRemaining.estimating",
+        "source_string": "Estimating time remaining...",
+        "translation": "Ta estima el tiempo que queda...",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
+        "identifier": "resourcePack.editor.timeRemaining.fewSeconds",
+        "source_string": "A few seconds remaining",
+        "translation": "Poco segundo que queda",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
+        "identifier": "resourcePack.editor.timeRemaining.seconds",
+        "source_string": "About %1$s seconds remaining",
+        "translation": "Mas o menos %1$s segundo que queda",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
+        "identifier": "resourcePack.editor.timeRemaining.oneMinute",
+        "source_string": "About 1 minute remaining",
+        "translation": "Mas o menos 1 minuto que queda",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
+        "identifier": "resourcePack.editor.timeRemaining.minutes",
+        "source_string": "About %1$s minutes remaining",
+        "translation": "Mas o menos %1$s minuto que queda",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
+        "identifier": "resourcePack.editor.exportProject.bakeLayouts",
+        "source_string": "Bake Layouts",
+        "translation": "Bake Layout",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
+        "identifier": "resourcePack.editor.exportProject.bakeLayouts.tooltip",
+        "source_string": "Places the blocks of every Layout into the exported world. This can take a while in a project with many Layouts; the Layouts are removed from the project again afterwards.",
+        "translation": "Pone el maga bloque de cada Layout na mundo exportao. Puede tarda esto na proyecto con muchos Layout; despues ay quita ya el maga Layout del proyecto otra vez.",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
+        "identifier": "resourcePack.editor.prefab.bake.recovering",
+        "source_string": "Removing %s layout(s) left baked in the world by an interrupted export or test world. Export and Test World are unavailable until this finishes",
+        "translation": "Ta quita %s layout que ya queda bake na mundo por un export o test world que interrumpio. Hende disponible el Export y Mundo de Test hasta que termina esto",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
+        "identifier": "resourcePack.editor.prefab.bake.restoreIncomplete",
+        "source_string": "Some layouts baked into the world for the export or test world could not be removed from the editor world. They will be removed the next time the world is opened or exported",
+        "translation": "Algun layout que ya bake na mundo para el export o test world no hay puede quita del mundo del editor. Ay quita ya con ellos el proximo vez que abri o export el mundo",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
+        "identifier": "resourcePack.editor.prefab.bake.recovered",
+        "source_string": "Removed the layouts left baked in the world by an interrupted export or test world",
+        "translation": "Ya quita el maga layout que ya queda bake na mundo por un export o test world que interrumpio",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
+        "identifier": "resourcePack.editor.prefab.bake.recoveryFailed",
+        "source_string": "Some layouts left baked in the world by an interrupted export or test world could not be removed. They will be removed the next time the world is opened or exported",
+        "translation": "Algun layout que ya queda bake na mundo por un export o test world que interrumpio no hay puede quita. Ay quita ya con ellos el proximo vez que abri o export el mundo",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
+        "identifier": "resourcePack.editor.prefab.bake.recovery.title",
+        "source_string": "Removing Baked Layouts",
+        "translation": "Ta Quita Maga Layout que ya Bake",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
+        "identifier": "resourcePack.editor.prefab.bake.recovery.message",
+        "source_string": "Removing layouts left baked in the world by an interrupted export or test world. The editor is unavailable until this finishes",
+        "translation": "Ta quita maga layout que ya queda bake na mundo por un export o test world que interrumpio. Hende disponible el editor hasta que termina esto",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
+        "identifier": "resourcePack.editor.prefab.bake.recovery.preparing",
+        "source_string": "Preparing...",
+        "translation": "Ta prepara...",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
+        "identifier": "resourcePack.editor.prefab.bake.recovery.progress",
+        "source_string": "Removing layouts (%1$s of %2$s)",
+        "translation": "Ta quita maga layout (%1$s de %2$s)",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
+        "identifier": "resourcePack.editor.prefab.bake.captureUnreadable",
+        "source_string": "A saved copy of the world under a baked layout could not be read and was set aside as '%s'. That layout may still be baked into the world",
+        "translation": "Un copia guardao del mundo debajo de un layout que ya bake no hay puede lee y ya pone aparte como '%s'. Puede ta bake pa ese layout na mundo",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
+        "identifier": "resourcePack.editor.playtest.Dialog.BakeLayouts",
+        "source_string": "Bake Layouts",
+        "translation": "Bake Layout",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
+        "identifier": "resourcePack.editor.playtest.Dialog.BakeLayouts.tooltip",
+        "source_string": "Places the blocks of every Layout into the test world. This can take a while in a project with many Layouts; the Layouts are removed from the project again afterwards.",
+        "translation": "Pone el maga bloque de cada Layout na mundo de test. Puede tarda esto na proyecto con muchos Layout; despues ay quita ya el maga Layout del proyecto otra vez.",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
+        "identifier": "resourcePack.editor.playtest.progress.title",
+        "source_string": "Creating Test World",
+        "translation": "Ta Crea Mundo de Test",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
+        "identifier": "resourcePack.editor.playtest.progress.message",
+        "source_string": "Preparing the test world...",
+        "translation": "Ta prepara el mundo de test...",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
+        "identifier": "resourcePack.editor.playtest.progress.cancelling",
+        "source_string": "Cancelling... Layouts already baked are being removed from the world",
+        "translation": "Ta cancela... Ta quita na mundo el maga layout que ya bake",
         "context": "null",
         "labels": "unassigned",
         "max_length": null
@@ -209192,9 +210320,153 @@
         "max_length": null
     },
     {
+        "identifier": "resourcePack.editor.playtest.progress.cancel.tooltip",
+        "source_string": "Stops creating the test world, so you stay in the editor. Layouts already baked are still removed from the world",
+        "translation": "Para el creacion del mundo de test, para queda tu na editor. Ta quita todavia na mundo el maga layout que ya bake",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
+        "identifier": "resourcePack.editor.playtestResult.Cancelled",
+        "source_string": "Test World cancelled",
+        "translation": "Cancelao el Mundo de Test",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
         "identifier": "resourcePack.editor.realmsPublish.button.downloadWorld",
         "source_string": "Download world",
         "translation": "Download Mundo",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
+        "identifier": "resourcePack.editor.realmsPublish.button.downloadProject",
+        "source_string": "Download project",
+        "translation": "Download proyecto",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
+        "identifier": "resourcePack.editor.realmsPublish.downloadingProject",
+        "source_string": "Downloading project from Realms...",
+        "translation": "Ta download proyecto de Realms...",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
+        "identifier": "resourcePack.editor.realmsPublish.downloadProjectSuccess",
+        "source_string": "Downloading project from Realms was successful. The project has been imported and is ready to open in Editor.",
+        "translation": "Ya download bien el proyecto de Realms. Ya import el proyecto y listo para abri na Editor.",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
+        "identifier": "resourcePack.editor.realmsPublish.toast.projectDownloadImported",
+        "source_string": "Download from Realms was successful. The project has been imported.",
+        "translation": "Ya download bien de Realms. Ya import el proyecto.",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
+        "identifier": "resourcePack.editor.realmsPublish.downloadProjectFailed",
+        "source_string": "Downloading project from Realms failed.",
+        "translation": "Ya falla el download de proyecto de Realms.",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
+        "identifier": "resourcePack.editor.realmsPublish.publishingProject",
+        "source_string": "Publishing project to Realms...",
+        "translation": "Ta Publica proyecto na Realms...",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
+        "identifier": "resourcePack.editor.realmsPublish.publishWorldSuccess",
+        "source_string": "Publishing world to Realms was successful.",
+        "translation": "Ya publica bien el mundo na Realms.",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
+        "identifier": "resourcePack.editor.realmsPublish.publishProjectSuccess",
+        "source_string": "Publishing project to Realms was successful.",
+        "translation": "Ya publica bien el proyecto na Realms.",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
+        "identifier": "resourcePack.editor.realmsPublish.publishWorldFailed",
+        "source_string": "Publishing world to Realms failed. Please try again later.",
+        "translation": "Ya falla el publica de mundo na Realms. Favor proba otra vez despues.",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
+        "identifier": "resourcePack.editor.realmsPublish.publishProjectFailed",
+        "source_string": "Publishing project to Realms failed. Please try again later.",
+        "translation": "Ya falla el publica de proyecto na Realms. Favor proba otra vez despues.",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
+        "identifier": "resourcePack.editor.realmsPublish.publishProjectFailedNonCompliantName",
+        "source_string": "Publishing project to Realms failed due to an invalid project name. Please update the project name and try again.",
+        "translation": "Ya falla el publica de proyecto na Realms por invalido el nombre del proyecto. Favor actualiza el nombre del proyecto y proba otra vez.",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
+        "identifier": "resourcePack.editor.realmsPublish.publishCancelled",
+        "source_string": "Publish to Realms was cancelled",
+        "translation": "Ya cancela el Publica na Realms",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
+        "identifier": "resourcePack.editor.realmsPublish.cancelling",
+        "source_string": "Cancelling...",
+        "translation": "Ta cancela...",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
+        "identifier": "resourcePack.editor.realmsPublish.cancel.tooltip",
+        "source_string": "Stops publishing before the upload to Realms starts. Layouts already baked are still removed from the world",
+        "translation": "Para el publica antes que principia el upload na Realms. Ta quita todavia na mundo el maga layout que ya bake",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
+        "identifier": "resourcePack.editor.statusBar.connectedPlayers.title",
+        "source_string": "Connected Players",
+        "translation": "Maga Jugador Connected",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
+        "identifier": "resourcePack.editor.statusBar.connectedPlayers.description",
+        "source_string": "Number of players currently connected to the world.",
+        "translation": "Numero de maga jugador que connected ahora na mundo.",
         "context": "null",
         "labels": "unassigned",
         "max_length": null
@@ -209208,9 +210480,273 @@
         "max_length": null
     },
     {
+        "identifier": "resourcePack.editor.statusBar.playerPosition.description",
+        "source_string": "Your current position in the world.",
+        "translation": "Tuyo posicion ahora na mundo.",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
+        "identifier": "resourcePack.editor.statusBar.cursorDelta.title",
+        "source_string": "Target Delta Position",
+        "translation": "Posicion Delta del Objetivo",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
+        "identifier": "resourcePack.editor.statusBar.cursorDelta.description",
+        "source_string": "The offset from your position to the cursor position.",
+        "translation": "El distancia de tuyo posicion hasta el posicion del cursor.",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
+        "identifier": "resourcePack.editor.statusBar.cursorPosition.title",
+        "source_string": "Target Position",
+        "translation": "Posicion del Objetivo",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
+        "identifier": "resourcePack.editor.statusBar.cursorPosition.description",
+        "source_string": "The position targeted by the cursor.",
+        "translation": "El posicion que ta apunta el cursor.",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
+        "identifier": "resourcePack.editor.statusBar.cursorBlock.title",
+        "source_string": "Target Block",
+        "translation": "Bloque del Objetivo",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
+        "identifier": "resourcePack.editor.statusBar.cursorBlock.description",
+        "source_string": "The block at the cursor position.",
+        "translation": "El bloque na posicion del cursor.",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
         "identifier": "resourcePack.editor.statusBar.cursorBiome.title",
         "source_string": "Target Biome",
         "translation": "Bioma Objetivo",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
+        "identifier": "resourcePack.editor.statusBar.cursorBiome.description",
+        "source_string": "The biome at the cursor position.",
+        "translation": "El bioma na posicion del cursor.",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
+        "identifier": "editor.prefabLayoutEditor.pane.bakeAll.progressCount",
+        "source_string": "Baking Layout instances into the world (%1$s of %2$s)",
+        "translation": "Ta bake maga instance de Layout na mundo (%1$s de %2$s)",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
+        "identifier": "resourcePack.editor.ClipboardPreviewControl.includeBlocks",
+        "source_string": "Include Blocks",
+        "translation": "Inclui Maga Bloque",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
+        "identifier": "resourcePack.editor.ClipboardPreviewControl.includeBlocks.tooltip",
+        "source_string": "When enabled, blocks in the clipboard are placed during paste. When disabled, blocks are skipped.",
+        "translation": "Cuando abrido, ay pone el maga bloque na clipboard durante paste. Cuando apagao, ay salta el maga bloque.",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
+        "identifier": "resourcePack.editor.ClipboardPreviewControl.includeEntities",
+        "source_string": "Include Entities",
+        "translation": "Inclui Maga Entidad",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
+        "identifier": "resourcePack.editor.ClipboardPreviewControl.includeEntities.tooltip",
+        "source_string": "When enabled, entities contained in the clipboard structure are spawned into the world during paste. When disabled, entities are skipped.",
+        "translation": "Cuando abrido, ay espawnea na mundo durante paste el maga entidad na estructura del clipboard. Cuando apagao, ay salta el maga entidad.",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
+        "identifier": "chat.settings.localChannelToggle",
+        "source_string": "Local channel",
+        "translation": "Local channel",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
+        "identifier": "commands.chatchannel.hidden.local",
+        "source_string": "Local chat hidden. Use '/chat show %1$s' to see it again.",
+        "translation": "Ya esconde el local chat. Usa '/chat show %1$s' para mira otra vez.",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
+        "identifier": "commands.chatchannel.shown.local",
+        "source_string": "Local chat shown",
+        "translation": "Ta mostra el local chat",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
+        "identifier": "commands.local.description",
+        "source_string": "Sends a message in the local chat channel.",
+        "translation": "Manda un mensahe na local chat channel.",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
+        "identifier": "createWorldScreen.experimentalCompactBlockStorage",
+        "source_string": "Compact Block Storage",
+        "translation": "Memoria Compacto de Bloque",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
+        "identifier": "createWorldScreen.experimentalCompactBlockStorageDescription",
+        "source_string": "Uses a new format to reduce on-disk block data size as chunks are saved.",
+        "translation": "Usa un nuevo format para reduci el grandor del data de bloque na disk cuando ta salva el maga chunk.",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
+        "identifier": "keyboard.keyName.break",
+        "source_string": "BREAK",
+        "translation": "BREAK",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
+        "identifier": "keyboard.keyName.break.short",
+        "source_string": "BREAK",
+        "translation": "BREAK",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
+        "identifier": "gameTest.error.negativeOrZeroRadius",
+        "source_string": "Invalid structure search radius provided of %s",
+        "translation": "Invalido el radius de busca de estructura: %s",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
+        "identifier": "gameTest.error.radiusLargerThanMaximum",
+        "source_string": "Radius of %s is greater than the max of %s",
+        "translation": "El radius de %s mas grande que el maximo de %s",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
+        "identifier": "gameTest.error.structuresNotCreated",
+        "source_string": "Ran into an issue spawning requested test tags!",
+        "translation": "Ya encontra problema na espawnea de maga test tag que ya pedi!",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
+        "identifier": "gameTest.error.cannotFindDimension",
+        "source_string": "Could not find the Dimension",
+        "translation": "No hay puede encontra el Dimension",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
+        "identifier": "gameTest.error.rotationStepsDefinedButNotProvided",
+        "source_string": "rotationSteps were defined, but no value was provided",
+        "translation": "Ya define el rotationSteps, pero no hay valor",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
+        "identifier": "gameTest.error.couldNotParseRotationSteps",
+        "source_string": "Could not parse %s as rotationSteps",
+        "translation": "No hay puede parse el %s como rotationSteps",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
+        "identifier": "gameTest.error.rotationStepsOutOfBounds",
+        "source_string": "rotationSteps %s is out of range",
+        "translation": "El rotationSteps %s fuera de rango",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
+        "identifier": "gameTest.error.couldNotParseTag",
+        "source_string": "Could not parse tag: %s",
+        "translation": "No hay puede parse el tag: %s",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
+        "identifier": "gameTest.error.unknownTag",
+        "source_string": "Incorrectly placed tag, %s, has unknown purpose",
+        "translation": "Tag que mal pone, %s, tiene purpose desconocido",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
+        "identifier": "gameTest.success.clearAll",
+        "source_string": "Successfully cleared all tests in %s",
+        "translation": "Ya limpia bien todo el maga test na %s",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
+        "identifier": "gameTest.success.clearAllWithTags",
+        "source_string": "Successfully cleared all tags %s in %s",
+        "translation": "Ya limpia bien todo el maga tag %s na %s",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
+        "identifier": "gameTest.success.testsCreated",
+        "source_string": "Created %s tests with tag(s) '%s'...",
+        "translation": "Ya crea %s test con tag '%s'...",
         "context": "null",
         "labels": "unassigned",
         "max_length": null
@@ -209232,6 +210768,22 @@
         "max_length": null
     },
     {
+        "identifier": "hbui.FailedToInviteToRealmModal.message",
+        "source_string": "%1$s can't be invited due to Realm restrictions.",
+        "translation": "No hay puede invita con %1$s por restriccion del Realm.",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
+        "identifier": "hbui.FailedToInviteToRealmModal.title",
+        "source_string": "Unable to invite",
+        "translation": "No hay puede invita",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
         "identifier": "hbui.HeroItem.group",
         "source_string": "Group",
         "translation": "Grupo",
@@ -209243,6 +210795,38 @@
         "identifier": "hbui.MarketplaceSearchRow.search",
         "source_string": "Search",
         "translation": "Busca",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
+        "identifier": "hbui.PreStartScreen.accessibilitySettings.globalVolumeDescription",
+        "source_string": "Overall volume of the game",
+        "translation": "Volumen total del juego",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
+        "identifier": "hbui.PreStartScreen.accessibilitySettings.globalVolumeTitle",
+        "source_string": "Global volume",
+        "translation": "Volumen global",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
+        "identifier": "hbui.PreStartScreen.languageSettings.allLanguages",
+        "source_string": "All languages",
+        "translation": "Todo el maga idioma",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
+        "identifier": "hbui.PreStartScreen.languageSettings.description",
+        "source_string": "Select your preferred language",
+        "translation": "Selecciona el de tuyo idioma preferido",
         "context": "null",
         "labels": "unassigned",
         "max_length": null
@@ -209272,9 +210856,57 @@
         "max_length": null
     },
     {
+        "identifier": "hbui.PreStartScreen.languageSettings.suggestedLanguage",
+        "source_string": "Suggested language",
+        "translation": "Idioma sugerido",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
+        "identifier": "hbui.PreStartScreen.languageSettings.ttsNotSupportedWarning",
+        "source_string": "The selected language is not supported by text to speech, so the screen reader won't work in this language.",
+        "translation": "El idioma que selecciona no soportao del text to speech, entonces no ay funciona el screen reader na este idioma.",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
+        "identifier": "hbui.RealmsNewStoryRoute.narration.title",
+        "source_string": "Add Story Screen",
+        "translation": "Screen de Agrega Story",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
         "identifier": "hbui.RealmsPDPScreen.hero.pro.button",
         "source_string": "Learn more",
         "translation": "Aprende mas",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
+        "identifier": "hbui.RealmsPDPScreen.hero.pro.header",
+        "source_string": "Professional Realms server",
+        "translation": "Realms server Profesional",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
+        "identifier": "hbui.RealmsPDPScreen.hero.pro.text",
+        "source_string": "Give your community a place to build on our most powerful private server yet! Host up to 50 players,** shape your world with advanced admin controls, and edit together in real time on PC.",
+        "translation": "Dale con el de tuyo comunidad un lugar para construi na el mas poderoso private server nuestro hasta ahora! Host hasta 50 jugador,** forma el de tuyo mundo con advanced admin control, y edit juntos na real time na PC.",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
+        "identifier": "hbui.RealmsPDPScreen.hero.pro.title",
+        "source_string": "Go big with Pro",
+        "translation": "Hace grande con Pro",
         "context": "null",
         "labels": "unassigned",
         "max_length": null
@@ -209288,6 +210920,70 @@
         "max_length": null
     },
     {
+        "identifier": "hbui.RealmsPDPScreen.pro.featureLine0.narration",
+        "source_string": "You plus 50 friends",
+        "translation": "Tu mas 50 amigo",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
+        "identifier": "hbui.RealmsPDPScreen.pro.featureLine0Num",
+        "source_string": "+50 friends",
+        "translation": "+50 amigo",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
+        "identifier": "hbui.RealmsPDPScreen.pro.featureLine1",
+        "source_string": "4 CPU cores",
+        "translation": "4 CPU core",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
+        "identifier": "hbui.RealmsPDPScreen.pro.featureLine2",
+        "source_string": "Adjustable render and sim distance",
+        "translation": "Ajustable el render y sim distance",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
+        "identifier": "hbui.RealmsPDPScreen.pro.featureLine3",
+        "source_string": "Real-time multi-user world editor",
+        "translation": "Editor de mundo na real time para muchos user",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
+        "identifier": "hbui.RealmsPDPScreen.pro.featureLine4",
+        "source_string": "Non-shared VM",
+        "translation": "VM hende compartido",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
+        "identifier": "hbui.RealmsPDPScreen.pro.featureLine5",
+        "source_string": "16 GB RAM",
+        "translation": "16 GB RAM",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
+        "identifier": "hbui.RealmsPDPScreen.pro.featureLine6",
+        "source_string": "Server performance metrics",
+        "translation": "Metrics de performance del server",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
         "identifier": "hbui.RealmsPDPScreen.pro.featureLine7.narration",
         "source_string": "Includes Marketplace Pass",
         "translation": "Incluido el Marketplace Pass",
@@ -209296,9 +210992,57 @@
         "max_length": null
     },
     {
+        "identifier": "hbui.RealmsPDPScreen.pro.narration",
+        "source_string": "Realms Pro features",
+        "translation": "Maga feature de Realms Pro",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
+        "identifier": "hbui.RealmsPDPScreen.pro.packageNarration",
+        "source_string": "Realms Pro package details",
+        "translation": "Detalles del package de Realms Pro",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
+        "identifier": "hbui.RealmsPDPScreen.proDisclaimer",
+        "source_string": "**Realms Pro: 50-player limit subject to device performance limitations. Game performance might be impacted by high numbers of simultaneous players on low-end performance devices.",
+        "translation": "**Realms Pro: el limite de 50 jugador sujeto con limitacion de performance del device. Puede afecta el performance del juego el mucho jugador al mismo tiempo na device de bajo performance.",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
+        "identifier": "hbui.RealmsPurchaseSubscriptionRoute.emptyStates.amazonUnavailable.body",
+        "source_string": "Sorry! Realms isn't available for purchase on Amazon devices at this time. For any questions, please contact support.",
+        "translation": "Perdon! Hende disponible para compra el Realms na maga Amazon device por ahora. Para cualquier pregunta, favor contacta con support.",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
         "identifier": "hbui.RealmsPurchaseSubscriptionRoute.emptyStates.amazonUnavailable.title",
         "source_string": "Notice",
         "translation": "Aviso",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
+        "identifier": "hbui.SocialDrawer.PlayerOptionsMenu.alreadyRealmMember",
+        "source_string": "Already a Realm member",
+        "translation": "Miembro ya de Realm",
+        "context": "null",
+        "labels": "unassigned",
+        "max_length": null
+    },
+    {
+        "identifier": "hbui.SocialDrawer.PlayerOptionsMenu.inviteSent",
+        "source_string": "Invite Sent",
+        "translation": "Ya Manda el Invite",
         "context": "null",
         "labels": "unassigned",
         "max_length": null
